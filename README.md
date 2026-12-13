@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on Smart Business Card platform<br><br>🌱 I’m currently learning Angular,SpringBoot,Nodejs and GCP<br><br>👯 I’m looking to collaborate on Web and Cloud based projects<br><br>💬 Ask me about React, Nextjs, Java<br><br>📫 How to reach me hansana@cybercatco.com<br><br>⚡ Fun fact Huge fan of ICED COFFE
+🌱 I’m currently learning Angular,SpringBoot,Nodejs and GCP<br><br>👯 I’m open to collaborate on Web, Cloud, IOT and Robotics projects<br><br>💬 Ask me about React, Nextjs, Java<br><br>📫 How to reach me hansana@cybercatco.com<br><br>⚡ Fun fact Huge fan of ICED COFFEE (not the normal one :) )
 
 
 ## 🌐 Socials:
